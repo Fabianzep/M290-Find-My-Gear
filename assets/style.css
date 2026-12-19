@@ -190,10 +190,4 @@ td.actions form {
   color: gray;
 }
 
-.vorschau {
-  display: block;
-  margin-bottom: 5px;
-  border: 1px solid #cccccc;
-  object-fit: contain;
-  background-color: white;
-}
+
