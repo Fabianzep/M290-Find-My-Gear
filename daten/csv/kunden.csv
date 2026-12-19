@@ -1,0 +1,6 @@
+KundenNr;Vorname;Nachname;Email;Telefon;Passworthash;Strasse;PLZ;Ort
+1;Lena;Meier;lena.meier@example.ch;079 111 22 33;$2y$10$GvQClktRjAjOqGvv/41eL.npLsoPldAcDTPr53Ly0.h/uSvvmDkpe;Bahnhofstrasse 12;6210;Sursee
+2;Luca;Bianchi;luca.bianchi@example.ch;078 222 33 44;$2y$10$GvQClktRjAjOqGvv/41eL.npLsoPldAcDTPr53Ly0.h/uSvvmDkpe;Pilatusstrasse 5;6003;Luzern
+3;Mia;Schürch;mia.schuerch@example.ch;NULL;$2y$10$GvQClktRjAjOqGvv/41eL.npLsoPldAcDTPr53Ly0.h/uSvvmDkpe;Dorfweg 3;6010;Kriens
+4;Noah;Keller;noah.keller@example.ch;076 444 55 66;$2y$10$GvQClktRjAjOqGvv/41eL.npLsoPldAcDTPr53Ly0.h/uSvvmDkpe;Seeallee 21;6020;Emmenbrücke
+5;Sara;Ramadani;sara.ramadani@example.ch;077 555 66 77;$2y$10$GvQClktRjAjOqGvv/41eL.npLsoPldAcDTPr53Ly0.h/uSvvmDkpe;Hauptstrasse 88;6280;Hochdorf

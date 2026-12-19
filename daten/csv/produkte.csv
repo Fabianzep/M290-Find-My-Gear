@@ -1,0 +1,106 @@
+ProduktNr;Name;Beschreibung;Preis;Lagerbestand;Bild;imSortiment;MarkenNr
+1;Alpha 7 IV;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Sony E.;2299;8;img/produkte/1.jpg;1;1
+2;Alpha 7R V;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Sony E.;3899;15;img/produkte/2.jpg;1;1
+3;Alpha 7C II;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Sony E.;2099;2;img/produkte/3.jpg;1;1
+4;Alpha 7CR;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Sony E.;2999;9;img/produkte/4.jpg;1;1
+5;Alpha 9 III;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Sony E.;6299;16;img/produkte/5.jpg;1;1
+6;Alpha 1;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Sony E.;6499;3;img/produkte/6.jpg;1;1
+7;Alpha 6700;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Sony E.;1499;10;img/produkte/7.jpg;1;1
+8;Alpha 6400;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Sony E.;899;17;img/produkte/8.jpg;1;1
+9;ZV-E10 II;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Sony E.;999;4;img/produkte/9.jpg;1;1
+10;ZV-E1;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Sony E.;2199;11;img/produkte/10.jpg;1;1
+11;EOS R5 Mark II;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Canon RF.;4499;18;img/produkte/11.jpg;1;2
+12;EOS R6 Mark II;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Canon RF.;2399;5;img/produkte/12.jpg;1;2
+13;EOS R8;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Canon RF.;1499;12;img/produkte/13.jpg;1;2
+14;EOS R7;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Canon RF.;1399;19;img/produkte/14.jpg;1;2
+15;EOS R10;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Canon RF.;949;6;img/produkte/15.jpg;1;2
+16;EOS R50;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Canon RF.;749;13;img/produkte/16.jpg;1;2
+17;EOS R100;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Canon RF.;549;0;img/produkte/17.jpg;1;2
+18;EOS 5D Mark IV;Spiegelreflex (DSLR) mit Vollformat-Sensor, Bajonett Canon EF.;2599;7;img/produkte/18.jpg;1;2
+19;EOS 90D;Spiegelreflex (DSLR) mit APS-C-Sensor, Bajonett Canon EF.;1199;14;img/produkte/19.jpg;1;2
+20;Z8;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Nikon Z.;3899;1;img/produkte/20.jpg;1;3
+21;Z6 III;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Nikon Z.;2699;8;img/produkte/21.jpg;1;3
+22;Zf;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Nikon Z.;2199;15;img/produkte/22.jpg;1;3
+23;Z5;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett Nikon Z.;1299;2;img/produkte/23.jpg;1;3
+24;Z50 II;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Nikon Z.;949;9;img/produkte/24.jpg;1;3
+25;Z fc;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Nikon Z.;999;16;img/produkte/25.jpg;1;3
+26;D850;Spiegelreflex (DSLR) mit Vollformat-Sensor, Bajonett Nikon F.;2799;3;img/produkte/26.jpg;1;3
+27;X-T5;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Fujifilm X.;1799;10;img/produkte/27.jpg;1;4
+28;X-T50;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Fujifilm X.;1399;17;img/produkte/28.jpg;1;4
+29;X-S20;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Fujifilm X.;1299;4;img/produkte/29.jpg;1;4
+30;X-H2S;Systemkamera (DSLM) mit APS-C-Sensor, Bajonett Fujifilm X.;2499;11;img/produkte/30.jpg;1;4
+31;GFX 100S II;Systemkamera (DSLM) mit Mittelformat-Sensor, Bajonett Fujifilm G.;5199;18;img/produkte/31.jpg;1;4
+32;Lumix S5 II;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett L-Mount.;1899;5;img/produkte/32.jpg;1;5
+33;Lumix S5 IIX;Systemkamera (DSLM) mit Vollformat-Sensor, Bajonett L-Mount.;2199;12;img/produkte/33.jpg;1;5
+34;Lumix GH7;Systemkamera (DSLM) mit Micro Four Thirds-Sensor, Bajonett Micro Four Thirds.;2099;0;img/produkte/34.jpg;1;5
+35;OM-1 Mark II;Systemkamera (DSLM) mit Micro Four Thirds-Sensor, Bajonett Micro Four Thirds.;2199;6;img/produkte/35.jpg;1;6
+36;FE 24-70mm GM II;Objektiv 24-70mm f/2.8, Anschluss Sony E (Vollformat).;2199;13;img/produkte/36.jpg;1;1
+37;FE 70-200mm GM OSS II;Objektiv 70-200mm f/2.8, Anschluss Sony E (Vollformat).;2699;20;img/produkte/37.jpg;1;1
+38;FE 16-35mm GM II;Objektiv 16-35mm f/2.8, Anschluss Sony E (Vollformat).;2399;7;img/produkte/38.jpg;1;1
+39;FE 50mm GM;Objektiv 50mm f/1.2, Anschluss Sony E (Vollformat).;2099;14;img/produkte/39.jpg;1;1
+40;FE 35mm GM;Objektiv 35mm f/1.4, Anschluss Sony E (Vollformat).;1499;1;img/produkte/40.jpg;1;1
+41;FE 85mm GM II;Objektiv 85mm f/1.4, Anschluss Sony E (Vollformat).;1999;8;img/produkte/41.jpg;1;1
+42;FE 20-70mm G;Objektiv 20-70mm f/4.0, Anschluss Sony E (Vollformat).;1399;15;img/produkte/42.jpg;1;1
+43;FE 50mm;Objektiv 50mm f/1.8, Anschluss Sony E (Vollformat).;219;2;img/produkte/43.jpg;1;1
+44;E 16-55mm G;Objektiv 16-55mm f/2.8, Anschluss Sony E (APS-C).;1149;9;img/produkte/44.jpg;1;1
+45;E 70-350mm G OSS;Objektiv 70-350mm f/4.5-6.3, Anschluss Sony E (APS-C).;849;16;img/produkte/45.jpg;1;1
+46;E 11mm;Objektiv 11mm f/1.8, Anschluss Sony E (APS-C).;549;3;img/produkte/46.jpg;1;1
+47;RF 24-70mm L IS USM;Objektiv 24-70mm f/2.8, Anschluss Canon RF (Vollformat).;2399;10;img/produkte/47.jpg;1;2
+48;RF 70-200mm L IS USM;Objektiv 70-200mm f/2.8, Anschluss Canon RF (Vollformat).;2799;17;img/produkte/48.jpg;1;2
+49;RF 15-35mm L IS USM;Objektiv 15-35mm f/2.8, Anschluss Canon RF (Vollformat).;2449;4;img/produkte/49.jpg;1;2
+50;RF 50mm L USM;Objektiv 50mm f/1.2, Anschluss Canon RF (Vollformat).;2349;11;img/produkte/50.jpg;1;2
+51;RF 85mm L USM;Objektiv 85mm f/1.2, Anschluss Canon RF (Vollformat).;2899;0;img/produkte/51.jpg;1;2
+52;RF 50mm STM;Objektiv 50mm f/1.8, Anschluss Canon RF (Vollformat).;219;5;img/produkte/52.jpg;1;2
+53;RF 35mm Macro IS STM;Objektiv 35mm f/1.8, Anschluss Canon RF (Vollformat).;529;12;img/produkte/53.jpg;1;2
+54;RF 24-105mm L IS USM;Objektiv 24-105mm f/4.0, Anschluss Canon RF (Vollformat).;1299;19;img/produkte/54.jpg;1;2
+55;RF-S 18-150mm IS STM;Objektiv 18-150mm f/3.5-6.3, Anschluss Canon RF-S (APS-C).;529;6;img/produkte/55.jpg;1;2
+56;RF-S 10-18mm IS STM;Objektiv 10-18mm f/4.5-6.3, Anschluss Canon RF-S (APS-C).;379;13;img/produkte/56.jpg;1;2
+57;EF 50mm STM;Objektiv 50mm f/1.8, Anschluss Canon EF (DSLR).;139;20;img/produkte/57.jpg;1;2
+58;EF 24-70mm L II USM;Objektiv 24-70mm f/2.8, Anschluss Canon EF (DSLR).;1899;7;img/produkte/58.jpg;1;2
+59;NIKKOR Z 24-70mm S;Objektiv 24-70mm f/2.8, Anschluss Nikon Z (Vollformat).;2299;14;img/produkte/59.jpg;1;3
+60;NIKKOR Z 70-200mm VR S;Objektiv 70-200mm f/2.8, Anschluss Nikon Z (Vollformat).;2599;1;img/produkte/60.jpg;1;3
+61;NIKKOR Z 24-120mm S;Objektiv 24-120mm f/4.0, Anschluss Nikon Z (Vollformat).;1099;8;img/produkte/61.jpg;1;3
+62;NIKKOR Z 50mm S;Objektiv 50mm f/1.8, Anschluss Nikon Z (Vollformat).;599;15;img/produkte/62.jpg;1;3
+63;NIKKOR Z 85mm S;Objektiv 85mm f/1.8, Anschluss Nikon Z (Vollformat).;799;2;img/produkte/63.jpg;1;3
+64;NIKKOR Z 14-30mm S;Objektiv 14-30mm f/4.0, Anschluss Nikon Z (Vollformat).;1299;9;img/produkte/64.jpg;1;3
+65;NIKKOR Z DX 16-50mm VR;Objektiv 16-50mm f/3.5-6.3, Anschluss Nikon Z (APS-C).;329;16;img/produkte/65.jpg;1;3
+66;NIKKOR Z DX 50-250mm VR;Objektiv 50-250mm f/4.5-6.3, Anschluss Nikon Z (APS-C).;399;3;img/produkte/66.jpg;1;3
+67;AF-S 50mm G;Objektiv 50mm f/1.8, Anschluss Nikon F (DSLR).;229;10;img/produkte/67.jpg;1;3
+68;XF 16-55mm R LM WR;Objektiv 16-55mm f/2.8, Anschluss Fujifilm X (APS-C).;1149;0;img/produkte/68.jpg;1;4
+69;XF 50-140mm R LM OIS WR;Objektiv 50-140mm f/2.8, Anschluss Fujifilm X (APS-C).;1499;4;img/produkte/69.jpg;1;4
+70;XF 35mm R;Objektiv 35mm f/1.4, Anschluss Fujifilm X (APS-C).;599;11;img/produkte/70.jpg;1;4
+71;XF 23mm R LM WR;Objektiv 23mm f/1.4, Anschluss Fujifilm X (APS-C).;899;18;img/produkte/71.jpg;1;4
+72;GF 45mm R WR;Objektiv 45mm f/2.8, Anschluss Fujifilm G (Mittelformat).;1699;5;img/produkte/72.jpg;1;4
+73;24-70mm DG DN II Art;Objektiv 24-70mm f/2.8, Anschluss Sony E (Vollformat).;1299;12;img/produkte/73.jpg;1;7
+74;28-70mm DG DN Contemporary;Objektiv 28-70mm f/2.8, Anschluss Sony E (Vollformat).;849;19;img/produkte/74.jpg;1;7
+75;35mm DG DN Art;Objektiv 35mm f/1.4, Anschluss Sony E (Vollformat).;849;6;img/produkte/75.jpg;1;7
+76;85mm DG DN Art;Objektiv 85mm f/1.4, Anschluss Sony E (Vollformat).;1099;13;img/produkte/76.jpg;1;7
+77;18-50mm DC DN Contemporary;Objektiv 18-50mm f/2.8, Anschluss Sony E (APS-C).;529;20;img/produkte/77.jpg;1;7
+78;18-50mm DC DN Contemporary;Objektiv 18-50mm f/2.8, Anschluss Canon RF-S (APS-C).;549;7;img/produkte/78.jpg;1;7
+79;24-70mm DG DN II Art;Objektiv 24-70mm f/2.8, Anschluss L-Mount (Vollformat).;1299;14;img/produkte/79.jpg;1;7
+80;28-75mm Di III VXD G2;Objektiv 28-75mm f/2.8, Anschluss Sony E (Vollformat).;849;1;img/produkte/80.jpg;1;8
+81;70-180mm Di III VC VXD G2;Objektiv 70-180mm f/2.8, Anschluss Sony E (Vollformat).;1249;8;img/produkte/81.jpg;1;8
+82;17-70mm Di III-A VC RXD;Objektiv 17-70mm f/2.8, Anschluss Sony E (APS-C).;699;15;img/produkte/82.jpg;1;8
+83;28-75mm Di III VXD G2;Objektiv 28-75mm f/2.8, Anschluss Nikon Z (Vollformat).;949;2;img/produkte/83.jpg;1;8
+84;Lumix S Pro 24-70mm;Objektiv 24-70mm f/2.8, Anschluss L-Mount (Vollformat).;2199;9;img/produkte/84.jpg;1;5
+85;M.Zuiko 12-40mm PRO II;Objektiv 12-40mm f/2.8, Anschluss Micro Four Thirds.;949;0;img/produkte/85.jpg;1;6
+86;Befree Advanced Alu Reisestativ;"Stativ. Anschluss/Kompatibilität: 1/4""-Zoll-Gewinde (Universal).";189;3;img/produkte/86.jpg;1;9
+87;Travel Tripod Aluminium;"Stativ. Anschluss/Kompatibilität: 1/4""-Zoll-Gewinde (Universal).";399;10;img/produkte/87.jpg;1;10
+88;GorillaPod 3K Kit;"Stativ. Anschluss/Kompatibilität: 1/4""-Zoll-Gewinde (bis 3 kg Traglast).";79;17;img/produkte/88.jpg;1;11
+89;VideoMic GO II;Mikrofon. Anschluss/Kompatibilität: Blitzschuh (Cold Shoe) & 3.5mm Klinke.;99;4;img/produkte/89.jpg;1;12
+90;Wireless PRO (2-Personen-Set);Mikrofon. Anschluss/Kompatibilität: Blitzschuh (Cold Shoe) & 3.5mm / USB-C.;399;11;img/produkte/90.jpg;1;12
+91;MKE 400 (2. Generation);Mikrofon. Anschluss/Kompatibilität: Blitzschuh (Cold Shoe) & 3.5mm Klinke.;199;18;img/produkte/91.jpg;1;13
+92;ECM-B1M Digitales Richtmikrofon;Mikrofon. Anschluss/Kompatibilität: Sony Multi-Interface-Schuh (MI-Shoe).;349;5;img/produkte/92.jpg;1;1
+93;XS-Pro Digital UV-Haze MRC nano (77mm);Filter. Anschluss/Kompatibilität: Objektiv-Filtergewinde 77mm.;69;12;img/produkte/93.jpg;1;14
+94;HD Nano Mk II CIR-PL Polfilter (82mm);Filter. Anschluss/Kompatibilität: Objektiv-Filtergewinde 82mm.;129;19;img/produkte/94.jpg;1;15
+95;Peter McKinnon Variable ND 2-5 Stops (77mm);Filter. Anschluss/Kompatibilität: Objektiv-Filtergewinde 77mm.;249;6;img/produkte/95.jpg;1;16
+96;Nano-X Black Diffusion 1/4 Filter (67mm);Filter. Anschluss/Kompatibilität: Objektiv-Filtergewinde 67mm.;49;13;img/produkte/96.jpg;1;17
+97;V1 Aufsteckblitz (Sony-Version);Blitz. Anschluss/Kompatibilität: Sony Multi-Interface-Schuh.;259;20;img/produkte/97.jpg;1;18
+98;Speedlite EL-5;Blitz. Anschluss/Kompatibilität: Canon Multifunktions-Zubehörschuh (RF).;429;7;img/produkte/98.jpg;1;2
+99;Amaran MC RGBWW Mini-LED;"Videolicht. Anschluss/Kompatibilität: 1/4""-Zoll-Gewinde / Cold Shoe.";99;14;img/produkte/99.jpg;1;19
+100;RS 4;"Gimbal. Anschluss/Kompatibilität: 1/4""-Zoll-Gewinde (bis 3 kg Nutzlast).";499;1;img/produkte/100.jpg;1;20
+101;Extreme PRO SDXC UHS-II 128 GB (300 MB/s);Speicherkarte. Anschluss/Kompatibilität: SD / SDXC-Kartenslot.;119;8;img/produkte/101.jpg;1;21
+102;TOUGH CFexpress Typ A 160 GB;Speicherkarte. Anschluss/Kompatibilität: CFexpress Typ A Slot (Sony Alpha).;349;0;img/produkte/102.jpg;1;1
+103;NP-FZ100 Original-Akku;Akku. Anschluss/Kompatibilität: Sony Alpha Vollformat & Alpha 6700.;85;2;img/produkte/103.jpg;1;1
+104;LP-E6P Lithium-Ionen-Akku;Akku. Anschluss/Kompatibilität: Canon EOS R5 Mark II / R6 Mark II / R7.;99;9;img/produkte/104.jpg;1;2
+105;Slide Lite Kameragurt (Schwarz);Kameragurt. Anschluss/Kompatibilität: Kameragurt-Ösen (Universal).;69;16;img/produkte/105.jpg;1;10

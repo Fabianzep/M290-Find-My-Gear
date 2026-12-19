@@ -1,0 +1,11 @@
+# FindMyGear – Zugriffsschutz für interne Dateien
+Options -Indexes
+DirectoryIndex index.php
+
+# Konfiguration mit Zugangsdaten nie ausliefern
+<FilesMatch "^(config\.local\.php|config\.sample\.php|\.gitignore|README\.md)$">
+  Require all denied
+</FilesMatch>
+
+# Interne Ordner sperren (SQL, Daten, Doku, PHP-Bibliotheken)
+RedirectMatch 404 ^/(inc|sql|daten)(/|$)

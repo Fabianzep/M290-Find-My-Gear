@@ -1,0 +1,9 @@
+InventarNr;KundenNr;ProduktNr;BestellNr;Seriennummer;Kaufdatum;Herkunft;Zustand
+1;1;1;1;SN-A74-100231;2026-10-03;FindMyGear;neu
+2;1;36;1;SN-GM2-554120;2026-10-03;FindMyGear;neu
+3;1;40;NULL;SN-35GM-77812;2025-06-14;extern;gebraucht
+4;2;27;2;SN-XT5-30012;2026-10-15;FindMyGear;neu
+5;2;70;2;SN-XF35-88120;2026-10-15;FindMyGear;neu
+6;3;12;NULL;SN-R6M2-41007;2024-12-20;extern;gebraucht
+7;4;34;NULL;SN-GH7-12093;2025-09-01;extern;sehr gut
+8;5;9;NULL;NULL;2025-03-11;extern;gut

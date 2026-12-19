@@ -1,0 +1,9 @@
+# Zugangsdaten – nie committen
+config.local.php
+
+# System- und Editordateien
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+~$*.xlsx

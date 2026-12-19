@@ -1,0 +1,7 @@
+BestellNr;KundenNr;Bestelldatum;Status;Zahlungsart;Versandart;Lieferstrasse;LieferPLZ;Lieferort
+1;1;2026-10-03;geliefert;TWINT;Post A-Post;Bahnhofstrasse 12;6210;Sursee
+2;2;2026-10-15;geliefert;Kreditkarte;Post A-Post;Pilatusstrasse 5;6003;Luzern
+3;1;2026-11-02;versendet;Rechnung;Post B-Post;Bahnhofstrasse 12;6210;Sursee
+4;3;2026-11-20;bezahlt;TWINT;Abholung;Dorfweg 3;6010;Kriens
+5;4;2026-11-28;offen;Vorkasse;Post A-Post;Seeallee 21;6020;Emmenbrücke
+6;5;2026-12-01;offen;Kreditkarte;Post A-Post;Hauptstrasse 88;6280;Hochdorf
