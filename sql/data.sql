@@ -3,6 +3,7 @@
 SET NAMES utf8mb4;
 
 -- marken (21 Datensätze, Quelle: Excel (Marke) + Ergänzung Land/Website)
+--Hier sind die ganzen Markenkategorien, welche wichtig sind um die Produkte zu Ordnen.
 INSERT INTO marken (MarkenNr, Name, Land, Website) VALUES
   (1, 'Sony', 'Japan', 'https://www.sony.com'),
   (2, 'Canon', 'Japan', 'https://www.canon.com'),
