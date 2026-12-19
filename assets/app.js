@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const wert = kategorie.querySelector('input:checked')?.value;
       document.querySelectorAll('.subtyp').forEach((box) => { box.hidden = box.dataset.kategorie !== wert; });
     };
-    kategorie.addEventListener('change', zeigen);
+    kategorie.addEventListener('change', zeign);
     zeigen();
   }
 });
