@@ -108,4 +108,4 @@ UPDATE produkte SET Bild = 'img/produkte/104.jpg' WHERE ProduktNr = 104;
 UPDATE produkte SET Bild = 'img/produkte/105.jpg' WHERE ProduktNr = 105;
 
 -- Kontrolle:
-SELECT ProduktNr, Name, Bild FROM produkte ORDER BY ProduktNr LIMIT 10;
+SELECT ProduktNr, Name, Bild FROM produkte ORDER BY ProduktNr LIMIT 10;.
