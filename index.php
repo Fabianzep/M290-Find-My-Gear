@@ -9,7 +9,7 @@ require_once __DIR__ . '/inc/layout.php';
 $marke = int_param($_GET, 'marke');
 
 // Alle Marken für die Auswahlliste
-$marken = query('SELECT * FROM marken')->fetchAll();
+$marken = query('SELECT * FROM marken')->fetchAll();.
 
 // Produkte mit Marke und den Angaben aus der passenden Kategorie-Tabelle.
 // JOIN: holt den Markennamen aus der Tabelle marken (jedes Produkt hat genau eine Marke).
