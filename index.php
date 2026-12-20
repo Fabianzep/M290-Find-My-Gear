@@ -12,6 +12,7 @@ $marke = int_param($_GET, 'marke');
 // Alle Marken für die Auswahlliste
 $marken = query('SELECT * FROM marken')->fetchAll();
 
+
 // Produkte mit Marke und den Angaben aus der passenden Kategorie-Tabelle.
 // JOIN: holt den Markennamen aus der Tabelle marken (jedes Produkt hat genau eine Marke).
 // LEFT JOIN: holt die Angaben aus kameras, objektive und zubehoer. Ein Produkt steht nur in
@@ -42,6 +43,7 @@ function kategorie(array $p): string
     if ($p['Brennweite'] !== null)   return 'Objektiv';
     return 'Zubehör';
 }
+
 
 /** Kurzinfo je nach Kategorie (Sensorformat, Brennweite/Lichtstärke oder Art). */
 function details(array $p): string
