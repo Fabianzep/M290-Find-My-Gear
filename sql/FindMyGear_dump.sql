@@ -22,6 +22,7 @@
 --
 
 
+
 DROP TABLE IF EXISTS `bestellpositionen`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!40101 SET character_set_client = utf8mb4 */;
@@ -67,6 +68,7 @@ UNLOCK TABLES;
 -- Table structure for table `bestellungen`
 --
 
+
 DROP TABLE IF EXISTS `bestellungen`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!40101 SET character_set_client = utf8mb4 */;
@@ -89,6 +91,7 @@ CREATE TABLE `bestellungen` (
 --
 -- Dumping data for table `bestellungen`
 --
+
 
 LOCK TABLES `bestellungen` WRITE;
 /*!40000 ALTER TABLE `bestellungen` DISABLE KEYS */;
