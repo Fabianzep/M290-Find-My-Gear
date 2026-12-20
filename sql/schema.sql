@@ -42,6 +42,7 @@ CREATE TABLE kunden (
 -- ---------------------------------------------------------------------
 -- Produkte (Supertyp) und Subtypen (1:1, PK ist zugleich FK)
 -- ---------------------------------------------------------------------
+
 CREATE TABLE produkte (
   ProduktNr     INT           NOT NULL AUTO_INCREMENT,
   Name          VARCHAR(120)  NOT NULL,
