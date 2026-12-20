@@ -5,6 +5,7 @@
 require_once __DIR__ . '/inc/functions.php';
 require_once __DIR__ . '/inc/layout.php';
 
+
 // Filter nach Marke (GET): index.php?marke=3 zeigt nur Produkte von Marke 3
 $marke = int_param($_GET, 'marke');
 
@@ -50,6 +51,7 @@ function details(array $p): string
     return (string)$p['Art'];
 }
 
+
 layout_start('Produkte', 'index.php');
 ?>
 <h1>Produktdatenbank</h1>
@@ -81,6 +83,7 @@ layout_start('Produkte', 'index.php');
         <th scope="col" class="num">Lager</th><th scope="col">Status</th><th scope="col">Aktionen</th>
       </tr>
     </thead>
+    
     <tbody>
     <?php foreach ($produkte as $p): ?>
       <tr>
