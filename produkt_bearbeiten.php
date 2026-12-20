@@ -7,6 +7,7 @@
 require_once __DIR__ . '/inc/functions.php';
 require_once __DIR__ . '/inc/layout.php';
 
+
 $id = int_param($_GET, 'id') ?? int_param($_POST, 'id');
 $istNeu = $id === null;
 
@@ -92,6 +93,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
     }
 
+         
     if (!$fehler) {
         $werte = [
             'name' => $daten['Name'], 'beschreibung' => $daten['Beschreibung'] === '' ? null : $daten['Beschreibung'],
@@ -134,6 +136,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
     }
 }
+
 
 $marken = query('SELECT * FROM marken')->fetchAll();
 
