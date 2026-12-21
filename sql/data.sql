@@ -136,6 +136,7 @@ INSERT INTO produkte (ProduktNr, Name, Beschreibung, Preis, Lagerbestand, Bild, 
   (104, 'LP-E6P Lithium-Ionen-Akku', 'Akku. Anschluss/Kompatibilität: Canon EOS R5 Mark II / R6 Mark II / R7.', 99, 9, 'img/produkte/104.jpg', 1, 2),
   (105, 'Slide Lite Kameragurt (Schwarz)', 'Kameragurt. Anschluss/Kompatibilität: Kameragurt-Ösen (Universal).', 69, 16, 'img/produkte/105.jpg', 1, 10);
 
+
 -- kameras (35 Datensätze, Quelle: Excel Blatt Kameras)
 INSERT INTO kameras (ProduktNr, Sensorformat, Typ) VALUES
   (1, 'Vollformat', 'Systemkamera (DSLM)'),
